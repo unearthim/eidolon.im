@@ -2,567 +2,776 @@
 <html lang="en">
 
 <head>
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "VisualArtwork",
+      "@id": "https://eidolon.im/#content",
+      "url": "https://eidolon.im",
+      "name": "eidolon.im | Spectral Presence",
+      "description": "An interactive digital experience exploring the Eidolon\u2014a phantom image that coalesces in stillness and fractures with motion. Move your cursor to witness the ephemeral nature of digital memory.",
+      "artMedium": "Interactive Digital Art",
+      "artForm": "Digital Monument",
+      "inLanguage": "en-US",
+      "datePublished": "2024-12-01",
+      "publisher": {
+        "@id": "https://unearth.im/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://eidolon.im/#website"
+      },
+      "author": [
         {
-          "@type": "VisualArtwork",
-          "@id": "https://eidolon.im/#content",
-          "url": "https://eidolon.im",
-          "name": "eidolon.im | Spectral Presence",
-          "description": "An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion. Move your cursor to witness the ephemeral nature of digital memory.",
-          "artMedium": "Interactive Digital Art",
-          "artForm": "Digital Monument",
-          "inLanguage": "en-US",
-          "datePublished": "2024-12-01",
-          "publisher": { "@id": "https://unearth.im/#organization" },
-          "isPartOf": { "@id": "https://eidolon.im/#website" },
-          "author": [
-            { "@id": "https://josiest.com/#person" },
-            { "@id": "https://felixvelas.co/#person" }
-          ]
+          "@id": "https://josiest.com/#person"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://eidolon.im/#website",
-          "url": "https://eidolon.im",
-          "name": "eidolon.im",
-          "publisher": { "@id": "https://unearth.im/#organization" }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://unearth.im/#organization",
-          "name": "Unearth Heritage Foundry",
-"alternateName": ["Unearth Foundry","Archive & Anvil","Unearth Anvil","Unearth Works","Cultural Infrastructure Foundry"],
-          "url": "https://unearth.im",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://unearth.im/favicon-32x32.png"
-          },
-          "foundingDate": "2024",
-          "sameAs": [
-            "https://twitter.com/unearthim",
-            "https://github.com/unearthim"
-          ]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://josiest.com/#person",
-          "name": "Josie Jefferson",
-          "url": "https://josiest.com",
-          "jobTitle": "Digital Archaeologist & Trust Architect",
-          "affiliation": { "@id": "https://unearth.im/#organization" },
-          "sameAs": ["https://notjojo.im"]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://felixvelas.co/#person",
-          "name": "Felix Velasco",
-          "url": "https://felixvelas.co",
-          "jobTitle": "Trust Architect & Digital Archaeologist",
-          "affiliation": { "@id": "https://unearth.im/#organization" },
-          "sameAs": ["https://www.linkedin.com/in/felix-velasco-b793015"]
+          "@id": "https://felixvelas.co/#person"
         }
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://eidolon.im/#website",
+      "url": "https://eidolon.im",
+      "name": "eidolon.im",
+      "publisher": {
+        "@id": "https://unearth.im/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://unearth.im/#organization",
+      "name": "Unearth Heritage Foundry",
+      "alternateName": [
+        "Unearth Foundry",
+        "Heritage Lab"
+      ],
+      "url": "https://unearth.im",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://unearth.im/fingerprint.png"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "addressCountry": "US"
+      },
+      "foundingDate": "2024",
+      "description": "A philosophical research collective and digital archaeology lab. We preserve web heritage, explore AI-human collaboration frameworks, and build cultural infrastructure through the Archive & Anvil methodology.",
+      "knowsAbout": [
+        { "@id": "https://archaeobytology.org/#concept" },
+        { "@id": "https://sentientification.com/#concept" },
+        { "@id": "https://myceloom.com/#protocol" },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Archaeology"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "AI-Human Collaboration"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Archive & Anvil"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Semantic IP"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Heritage Preservation"
+        }
+      ],
+      "subOrganization": {
+        "@id": "https://unearth.works/#organization"
+      },
+      "sameAs": [
+        "https://www.google.com/search?kgmid=/g/11yt8wf8rr",
+        "https://unearth.wiki",
+        "https://unearth.land",
+        "https://unearth.fyi",
+        "https://unearth.site",
+        "https://unearth.spot",
+        "https://unearth.name",
+        "https://unearth.page",
+        "https://unearth.ink",
+        "https://unearth.click",
+        "https://linkedin.com/company/unearthim",
+        "https://twitter.com/unearthim",
+        "https://github.com/unearthim",
+        "https://zenodo.org/communities/unearthim"
+      ],
+      "founder": [
+        {
+          "@id": "https://josiest.com/#person"
+        },
+        {
+          "@id": "https://felixvelas.co/#person"
+        }
+      ],
+      "member": [
+        {
+          "@id": "https://josiest.com/#person"
+        },
+        {
+          "@id": "https://felixvelas.co/#person"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://unearth.works/#organization",
+      "name": "Unearth Anvil",
+      "alternateName": ["Unearth Works", "Anvil Consulting"],
+      "description": "The consulting arm of Unearth Heritage Foundry, offering digital archaeology services, heritage preservation consulting, semantic infrastructure development, and Archive & Anvil methodology implementation.",
+      "url": "https://unearth.works",
+      "parentOrganization": {
+        "@id": "https://unearth.im/#organization"
+      },
+      "sameAs": [
+        "https://unearth.works"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archaeobytology.org/#concept",
+      "name": "Archaeobytology",
+      "alternateName": ["Digital Archaeology of Data", "The Archaeology of Digital Artifacts"],
+      "description": "The systematic study and preservation of digital artifacts, data structures, and online cultural heritage. A discipline that applies archaeological methodologies to the excavation, documentation, and interpretation of digital remains.",
+      "url": "https://archaeobytology.org",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "Digital Heritage Studies"
+      },
+      "sameAs": [
+        "https://www.google.com/search?kgmid=/g/11yt8qm_qh",
+        "https://archaeobytology.org",
+        "https://zenodo.org/communities/archaeobytology/"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://sentientification.com/#concept",
+      "name": "Sentientification",
+      "alternateName": ["The Sentientification Framework"],
+      "description": "A philosophical and technical framework for understanding the emergence of sentience-like properties in complex systems, particularly in AI-human collaborative contexts.",
+      "url": "https://sentientification.com",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AI Philosophy & Consciousness Studies"
+      },
+      "sameAs": [
+        "https://www.google.com/search?kgmid=/g/11yt8wsd1s",
+        "https://sentientification.com",
+        "https://sentientification.org",
+        "https://zenodo.org/communities/sentientification/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://josiest.com/#person",
+      "name": "Josie Jefferson",
+      "url": "https://josiest.com",
+      "jobTitle": "Co-Founder & Digital Archaeologist",
+      "memberOf": {
+        "@id": "https://unearth.im/#organization"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ICQ-UIN",
+          "name": "Legacy Web1 Identifier",
+          "value": "1428955",
+          "description": "Seven-digit pioneer-era UIN from the 1997 Mirabilis ICQ network, serving as a foundational node in the author's digital provenance."
+        }
+      ],
+      "sameAs": [
+        "https://notjojo.im",
+        "https://orcid.org/0009-0006-3330-8214",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Jefferson%2C%20Josie%22&l=list&p=1&s=10&sort=bestmatch"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://felixvelas.co/#person",
+      "name": "Felix Velasco",
+      "givenName": "Felix Jefferson",
+      "familyName": "Velasco",
+      "alternateName": [
+        "Jeff Velasco",
+        "Felix J Velasco",
+        "Felix Jefferson Velasco",
+        "Felix Jefferson T. Velasco"
+      ],
+      "description": "Co-Founder of Unearth Heritage Foundry and Digital Archaeologist specializing in the intersection of digital heritage preservation, as well as AI and human consciousness.",
+      "url": "https://felixvelas.co",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Vassar College",
+        "url": "https://www.vassar.edu/",
+        "sameAs": "https://en.wikipedia.org/wiki/Vassar_College"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Washington",
+        "url": "https://www.washington.edu/",
+        "sameAs": "https://en.wikipedia.org/wiki/University_of_Washington",
+        "description": "Fiscal Specialist; Fiscal Supervisor; Operations Specialist; Operations Manager;Assistant Director (17-year tenure)"
+      },
+      "image": "https://felixvelas.co/portrait.jpg",
+      "knowsAbout": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Sentientification",
+          "url": "https://sentientification.com/definition/",
+          "sameAs": "https://www.google.com/search?kgmid=/g/11yt8wsd1s"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Archaeobytology",
+          "url": "https://archaeobytology.org/definition/",
+          "sameAs": "https://www.google.com/search?kgmid=/g/11yt8qm_qh"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Myceloom",
+          "url": "https://myceloom.com/definition/"
+        }
+      ],
+      "jobTitle": "Co-Founder & Digital Archaeologist",
+      "memberOf": {
+        "@id": "https://unearth.im/#organization"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ICQ-UIN",
+          "name": "Legacy Web1 Identifier",
+          "value": "641658",
+          "description": "Six-digit pioneer-era UIN from the 1997 Mirabilis ICQ network, serving as a foundational node in the author's digital provenance."
+        }
+      ],
+      "sameAs": [
+        "https://web.archive.org/web/19990128143729/http://members.aol.com/AJJVelasco/me.html",
+        "https://web.archive.org/web/19981205002319/http://members.aol.com/AJJVelasco/home.html",
+        "https://web.archive.org/web/20040610152114/chez.com/fejjie",
+        "https://web.archive.org/web/20000302095404/http://untitled.kcizone.com/",
+        "https://web.archive.org/web/20000915145128/http://freespeech.org/untitled/me.html",
+        "https://web.archive.org/web/20000819091935/http://freespeech.org/untitled/",
+        "https://www.linkedin.com/in/felix-velasco-b793015",
+        "https://facebook.com/felix.velasco",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Velasco%2C%20Felix%22&l=list&p=1&s=10&sort=bestmatch",
+        "https://orcid.org/0009-0001-6047-0595",
+        "https://unearth.im/felix.html",
+        "https://unearth.name/felix.html"
+      ]
     }
-    </script>
+  ]
+}
+</script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- === Primary Meta Tags === -->
-    <title>Spectral Presence | eidolon.im</title>
-    <meta name="title" content="Spectral Presence | eidolon.im">
-    <meta name="description" content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion. Move your cursor to witness the ephemeral nature of digital memory.">
-    <meta name="keywords" content="eidolon, spectral art, interactive art, digital monument, phantom image, motion art, digital archaeology, generative art">
-    <meta name="author" content="eidolon.im (by unearth heritage foundry - archive & anvil - unearth.im)">
-    <meta name="robots" content="index, follow">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="language" content="English">
-    
-    <!-- === Canonical Link === -->
-    <link rel="canonical" href="https://eidolon.im" />
-  
-    <!-- === Webmention Endpoint === -->
-    <link rel="webmention" href="https://webmention.io/unearth.im/webmention" />
+  <!-- === Primary Meta Tags === -->
+  <title>Spectral Presence | eidolon.im</title>
+  <meta name="title" content="Spectral Presence | eidolon.im">
+  <meta name="description"
+    content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion. Move your cursor to witness the ephemeral nature of digital memory.">
+  <meta name="keywords"
+    content="eidolon, spectral art, interactive art, digital monument, phantom image, motion art, digital archaeology, generative art">
+  <meta name="author" content="eidolon.im (by unearth heritage foundry - archive & anvil - unearth.im)">
+  <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="language" content="English">
 
-    <!-- === Open Graph / Facebook === -->
-    <meta property="og:type" content="website"> 
-    <meta property="og:url" content="https://eidolon.im">
-    <meta property="og:title" content="Spectral Presence | eidolon.im">
-    <meta property="og:description" content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion.">
-    <meta property="og:image" content="https://eidolon.im/og-image.png">
-    <meta property="og:site_name" content="eidolon.im">
+  <!-- === Canonical Link === -->
+  <link rel="canonical" href="https://eidolon.im" />
 
-    <!-- === Twitter Card === -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://eidolon.im">
-    <meta property="twitter:title" content="Spectral Presence | eidolon.im">
-    <meta property="twitter:description" content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion.">
-    <meta property="twitter:image" content="https://eidolon.im/og-image.png">
+  <!-- === Webmention Endpoint === -->
+  <link rel="webmention" href="https://webmention.io/unearth.im/webmention" />
 
-    <!-- === Favicons === -->
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="alternate icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- === Open Graph / Facebook === -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eidolon.im">
+  <meta property="og:title" content="Spectral Presence | eidolon.im">
+  <meta property="og:description"
+    content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion.">
+  <meta property="og:image" content="https://eidolon.im/og-image.png">
+  <meta property="og:site_name" content="eidolon.im">
 
-    <!-- === Brand Color Meta Tags === -->
-    <meta name="theme-color" content="#050505">
-    <meta name="msapplication-TileColor" content="#00ff41">
-    <style>
-        :root {
-            --bg-color: #050505;
-            --text-color: #aaaaaa;
-            --accent-color: #e0e0e0;
-            --highlight-color: #00ff41;
-        }
+  <!-- === Twitter Card === -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://eidolon.im">
+  <meta property="twitter:title" content="Spectral Presence | eidolon.im">
+  <meta property="twitter:description"
+    content="An interactive digital experience exploring the Eidolon—a phantom image that coalesces in stillness and fractures with motion.">
+  <meta property="twitter:image" content="https://eidolon.im/og-image.png">
 
-        body,
-        html {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Courier New', Courier, monospace;
-            overflow: hidden;
-            cursor: crosshair;
-        }
+  <!-- === Favicons === -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-        #canvas-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 1;
-        }
+  <!-- === Brand Color Meta Tags === -->
+  <meta name="theme-color" content="#050505">
+  <meta name="msapplication-TileColor" content="#00ff41">
+  <style>
+    :root {
+      --bg-color: #050505;
+      --text-color: #aaaaaa;
+      --accent-color: #e0e0e0;
+      --highlight-color: #00ff41;
+    }
 
-        /* UI Layer - Interaction needs to be enabled for specific elements */
-        #ui-layer {
-            position: absolute;
-            bottom: 40px;
-            left: 40px;
-            z-index: 10;
-            pointer-events: none;
-            /* Let clicks pass through to canvas by default */
-            mix-blend-mode: difference;
-        }
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Courier New', Courier, monospace;
+      overflow: hidden;
+      cursor: crosshair;
+    }
 
-        h1 {
-            font-size: 1.2rem;
-            font-weight: 400;
-            letter-spacing: 0.2em;
-            margin: 0 0 10px 0;
-            color: var(--accent-color);
-            text-transform: uppercase;
-            opacity: 0.8;
-            cursor: pointer;
-            pointer-events: auto;
-            /* Enable clicking on the title */
-            transition: opacity 0.3s ease;
-            text-decoration: none;
-            display: inline-block;
-            border-bottom: 1px solid transparent;
-        }
+    #canvas-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
 
-        h1:hover {
-            opacity: 1;
-            border-bottom: 1px solid var(--highlight-color);
-            text-shadow: 0 0 8px rgba(0, 255, 65, 0.5);
-        }
+    /* UI Layer - Interaction needs to be enabled for specific elements */
+    #ui-layer {
+      position: absolute;
+      bottom: 40px;
+      left: 40px;
+      z-index: 10;
+      pointer-events: none;
+      /* Let clicks pass through to canvas by default */
+      mix-blend-mode: difference;
+    }
 
-        p {
-            font-size: 0.8rem;
-            margin: 0;
-            opacity: 0.6;
-            max-width: 300px;
-            line-height: 1.4;
-        }
+    h1 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      margin: 0 0 10px 0;
+      color: var(--accent-color);
+      text-transform: uppercase;
+      opacity: 0.8;
+      cursor: pointer;
+      pointer-events: auto;
+      /* Enable clicking on the title */
+      transition: opacity 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      border-bottom: 1px solid transparent;
+    }
 
-        .status-indicator {
-            display: inline-block;
-            width: 8px;
-            height: 8px;
-            background-color: var(--highlight-color);
-            border-radius: 50%;
-            margin-right: 10px;
-            box-shadow: 0 0 5px var(--highlight-color);
-            transition: all 0.2s ease;
-        }
+    h1:hover {
+      opacity: 1;
+      border-bottom: 1px solid var(--highlight-color);
+      text-shadow: 0 0 8px rgba(0, 255, 65, 0.5);
+    }
 
-        .status-indicator.unstable {
-            background-color: #ff0055;
-            box-shadow: 0 0 8px #ff0055, 0 0 15px #ff0055;
-        }
+    p {
+      font-size: 0.8rem;
+      margin: 0;
+      opacity: 0.6;
+      max-width: 300px;
+      line-height: 1.4;
+    }
 
-        /* CRT Scanline effect overlay */
-        .scanlines {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(to bottom,
-                    rgba(255, 255, 255, 0),
-                    rgba(255, 255, 255, 0) 50%,
-                    rgba(0, 0, 0, 0.2) 50%,
-                    rgba(0, 0, 0, 0.2));
-            background-size: 100% 4px;
-            pointer-events: none;
-            z-index: 20;
-            opacity: 0.3;
-        }
+    .status-indicator {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-color: var(--highlight-color);
+      border-radius: 50%;
+      margin-right: 10px;
+      box-shadow: 0 0 5px var(--highlight-color);
+      transition: all 0.2s ease;
+    }
 
-        .vignette {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
-            pointer-events: none;
-            z-index: 21;
-        }
+    .status-indicator.unstable {
+      background-color: #ff0055;
+      box-shadow: 0 0 8px #ff0055, 0 0 15px #ff0055;
+    }
 
-        /* Footer */
-        #footer {
-            position: fixed;
-            bottom: 20px;
-            width: 100%;
-            text-align: center;
-            font-size: 0.7rem;
-            opacity: 0.4;
-            z-index: 15;
-            pointer-events: none;
-            /* Allow clicks through the empty space */
-            letter-spacing: 0.1em;
-        }
+    /* CRT Scanline effect overlay */
+    .scanlines {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom,
+          rgba(255, 255, 255, 0),
+          rgba(255, 255, 255, 0) 50%,
+          rgba(0, 0, 0, 0.2) 50%,
+          rgba(0, 0, 0, 0.2));
+      background-size: 100% 4px;
+      pointer-events: none;
+      z-index: 20;
+      opacity: 0.3;
+    }
 
-        #footer a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px solid rgba(170, 170, 170, 0.3);
-            pointer-events: auto;
-            /* Enable clicking the link */
-            transition: all 0.3s ease;
-        }
+    .vignette {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
+      pointer-events: none;
+      z-index: 21;
+    }
 
-        #footer a:hover {
-            opacity: 1;
-            color: var(--highlight-color);
-            border-bottom-color: var(--highlight-color);
-        }
+    /* Footer */
+    #footer {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.7rem;
+      opacity: 0.4;
+      z-index: 15;
+      pointer-events: none;
+      /* Allow clicks through the empty space */
+      letter-spacing: 0.1em;
+    }
 
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.85);
-            z-index: 100;
-            justify-content: center;
-            align-items: center;
-            backdrop-filter: blur(5px);
-        }
+    #footer a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(170, 170, 170, 0.3);
+      pointer-events: auto;
+      /* Enable clicking the link */
+      transition: all 0.3s ease;
+    }
 
-        .modal.visible {
-            display: flex;
-        }
+    #footer a:hover {
+      opacity: 1;
+      color: var(--highlight-color);
+      border-bottom-color: var(--highlight-color);
+    }
 
-        .modal-content {
-            background-color: #0a0a0a;
-            border: 1px solid #333;
-            padding: 40px;
-            max-width: 500px;
-            width: 80%;
-            box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
-            position: relative;
-        }
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.85);
+      z-index: 100;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(5px);
+    }
 
-        .modal-content h2 {
-            font-size: 1rem;
-            color: var(--highlight-color);
-            margin-top: 0;
-            margin-bottom: 20px;
-            border-bottom: 1px solid #333;
-            padding-bottom: 10px;
-            letter-spacing: 0.1em;
-        }
+    .modal.visible {
+      display: flex;
+    }
 
-        .modal-content p {
-            font-size: 0.9rem;
-            line-height: 1.6;
-            margin-bottom: 15px;
-            max-width: 100%;
-            opacity: 0.8;
-        }
+    .modal-content {
+      background-color: #0a0a0a;
+      border: 1px solid #333;
+      padding: 40px;
+      max-width: 500px;
+      width: 80%;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+      position: relative;
+    }
 
-        .modal-close {
-            margin-top: 20px;
-            background: transparent;
-            border: 1px solid #444;
-            color: #888;
-            padding: 10px 20px;
-            font-family: inherit;
-            cursor: pointer;
-            font-size: 0.8rem;
-            transition: all 0.2s;
-            width: 100%;
-        }
+    .modal-content h2 {
+      font-size: 1rem;
+      color: var(--highlight-color);
+      margin-top: 0;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 10px;
+      letter-spacing: 0.1em;
+    }
 
-        .modal-close:hover {
-            border-color: var(--highlight-color);
-            color: var(--highlight-color);
-            background: rgba(0, 255, 65, 0.05);
-        }
-    </style>
+    .modal-content p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+      max-width: 100%;
+      opacity: 0.8;
+    }
+
+    .modal-close {
+      margin-top: 20px;
+      background: transparent;
+      border: 1px solid #444;
+      color: #888;
+      padding: 10px 20px;
+      font-family: inherit;
+      cursor: pointer;
+      font-size: 0.8rem;
+      transition: all 0.2s;
+      width: 100%;
+    }
+
+    .modal-close:hover {
+      border-color: var(--highlight-color);
+      color: var(--highlight-color);
+      background: rgba(0, 255, 65, 0.05);
+    }
+  </style>
 </head>
 
 <body>
 
-    <div id="canvas-container">
-        <canvas id="eidolonCanvas"></canvas>
+  <div id="canvas-container">
+    <canvas id="eidolonCanvas"></canvas>
+  </div>
+
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+
+  <div id="ui-layer">
+    <!-- Added onclick to trigger modal -->
+    <h1 id="title-trigger"><span class="status-indicator" id="statusLight"></span>eidolon.im</h1>
+    <p id="statusText">ENTITY COALESCING...</p>
+    <p style="margin-top: 10px; font-size: 0.7rem; opacity: 0.4;">// MOVEMENT INTRODUCES ENTROPY</p>
+  </div>
+
+  <div id="footer">
+    <small>
+      a <b><a href="https://sentientification.com" target="_blank" rel="noopener noreferrer">liminal mind
+          meld</a></b> collaboration:<br>
+      digital monument by <b><a href="https://unearth.im" target="_blank" rel="noopener noreferrer">unearth.im</a></b> |
+      <b><a href="https://archaeobytology.org" target="_blank" rel="noopener noreferrer">archive & anvil</a></b>
+    </small>
+  </div>
+
+  <!-- Artist Statement Modal -->
+  <div id="about-modal" class="modal">
+    <div class="modal-content">
+      <h2>// EIDOLON_PROTOCOL</h2>
+      <p>In a digital landscape defined by relentless velocity, clarity is a rare artifact.</p>
+      <p><strong>Eidolon</strong> (from the Greek <em>eidolon</em>, a phantom or idealized image) is a generative
+        entity that exists in the quiet spaces of the web.</p>
+      <p>It reacts to your digital presence. Aggressive movement introduces entropy, fracturing the image into
+        noise and glitch. Only in stillness—when the cursor rests and attention focuses—does the form coalesce.
+      </p>
+      <p>It is a reminder: To see clearly, we must first stop moving.</p>
+      <button class="modal-close" id="close-btn">[ CLOSE TERMINAL ]</button>
     </div>
+  </div>
 
-    <div class="scanlines"></div>
-    <div class="vignette"></div>
+  <script>
+    /**
+     * EIDOLON.IM
+     * Concept: A digital ghost that forms when you are still, and fractures when you move.
+     */
 
-    <div id="ui-layer">
-        <!-- Added onclick to trigger modal -->
-        <h1 id="title-trigger"><span class="status-indicator" id="statusLight"></span>eidolon.im</h1>
-        <p id="statusText">ENTITY COALESCING...</p>
-        <p style="margin-top: 10px; font-size: 0.7rem; opacity: 0.4;">// MOVEMENT INTRODUCES ENTROPY</p>
-    </div>
+    const canvas = document.getElementById('eidolonCanvas');
+    const ctx = canvas.getContext('2d');
+    const statusLight = document.getElementById('statusLight');
+    const statusText = document.getElementById('statusText');
 
-    <div id="footer">
-        <small>
-            a <b><a href="https://sentientification.com" target="_blank" rel="noopener noreferrer">liminal mind
-                    meld</a></b> collaboration:<br>
-            digital monument by <b><a href="https://unearth.im" target="_blank"
-                    rel="noopener noreferrer">unearth.im</a></b> | <b><a href="https://archaeobytology.org"
-                    target="_blank" rel="noopener noreferrer">archive & anvil</a></b>
-        </small>
-    </div>
+    // Modal Logic
+    const modal = document.getElementById('about-modal');
+    const titleTrigger = document.getElementById('title-trigger');
+    const closeBtn = document.getElementById('close-btn');
 
-    <!-- Artist Statement Modal -->
-    <div id="about-modal" class="modal">
-        <div class="modal-content">
-            <h2>// EIDOLON_PROTOCOL</h2>
-            <p>In a digital landscape defined by relentless velocity, clarity is a rare artifact.</p>
-            <p><strong>Eidolon</strong> (from the Greek <em>eidolon</em>, a phantom or idealized image) is a generative
-                entity that exists in the quiet spaces of the web.</p>
-            <p>It reacts to your digital presence. Aggressive movement introduces entropy, fracturing the image into
-                noise and glitch. Only in stillness—when the cursor rests and attention focuses—does the form coalesce.
-            </p>
-            <p>It is a reminder: To see clearly, we must first stop moving.</p>
-            <button class="modal-close" id="close-btn">[ CLOSE TERMINAL ]</button>
-        </div>
-    </div>
+    titleTrigger.addEventListener('click', () => {
+      modal.classList.add('visible');
+    });
 
-    <script>
-        /**
-         * EIDOLON.IM
-         * Concept: A digital ghost that forms when you are still, and fractures when you move.
-         */
+    closeBtn.addEventListener('click', () => {
+      modal.classList.remove('visible');
+    });
 
-        const canvas = document.getElementById('eidolonCanvas');
-        const ctx = canvas.getContext('2d');
-        const statusLight = document.getElementById('statusLight');
-        const statusText = document.getElementById('statusText');
+    // Close modal if clicking outside content
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('visible');
+      }
+    });
 
-        // Modal Logic
-        const modal = document.getElementById('about-modal');
-        const titleTrigger = document.getElementById('title-trigger');
-        const closeBtn = document.getElementById('close-btn');
+    let width, height;
+    let particles = [];
+    const PARTICLE_COUNT = 3500;
+    const DAMPING = 0.95; // How fast entropy decays
 
-        titleTrigger.addEventListener('click', () => {
-            modal.classList.add('visible');
-        });
+    // Mouse State
+    let mouse = { x: 0, y: 0 };
+    let lastMouse = { x: 0, y: 0 };
+    let velocity = 0;
+    let entropy = 0; // 0 = ordered, 100+ = chaotic
 
-        closeBtn.addEventListener('click', () => {
-            modal.classList.remove('visible');
-        });
+    // Resize handler
+    function resize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = width;
+      canvas.height = height;
+      initParticles();
+    }
+    window.addEventListener('resize', resize);
 
-        // Close modal if clicking outside content
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) {
-                modal.classList.remove('visible');
-            }
-        });
+    // Mouse tracking
+    window.addEventListener('mousemove', (e) => {
+      lastMouse.x = mouse.x;
+      lastMouse.y = mouse.y;
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
 
-        let width, height;
-        let particles = [];
-        const PARTICLE_COUNT = 3500;
-        const DAMPING = 0.95; // How fast entropy decays
+      const dx = mouse.x - lastMouse.x;
+      const dy = mouse.y - lastMouse.y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      velocity += dist * 1.5;
+    });
 
-        // Mouse State
-        let mouse = { x: 0, y: 0 };
-        let lastMouse = { x: 0, y: 0 };
-        let velocity = 0;
-        let entropy = 0; // 0 = ordered, 100+ = chaotic
+    // Touch support
+    window.addEventListener('touchmove', (e) => {
+      const t = e.touches[0];
+      lastMouse.x = mouse.x;
+      lastMouse.y = mouse.y;
+      mouse.x = t.clientX;
+      mouse.y = t.clientY;
 
-        // Resize handler
-        function resize() {
-            width = window.innerWidth;
-            height = window.innerHeight;
-            canvas.width = width;
-            canvas.height = height;
-            initParticles();
-        }
-        window.addEventListener('resize', resize);
+      const dx = mouse.x - lastMouse.x;
+      const dy = mouse.y - lastMouse.y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      velocity += dist * 1.5;
+    });
 
-        // Mouse tracking
-        window.addEventListener('mousemove', (e) => {
-            lastMouse.x = mouse.x;
-            lastMouse.y = mouse.y;
-            mouse.x = e.clientX;
-            mouse.y = e.clientY;
+    class Particle {
+      constructor() {
+        this.reset();
+      }
 
-            const dx = mouse.x - lastMouse.x;
-            const dy = mouse.y - lastMouse.y;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-            velocity += dist * 1.5;
-        });
+      reset() {
+        const angle = Math.random() * Math.PI * 2;
+        const radius = Math.pow(Math.random(), 0.5) * (Math.min(width, height) * 0.25);
 
-        // Touch support
-        window.addEventListener('touchmove', (e) => {
-            const t = e.touches[0];
-            lastMouse.x = mouse.x;
-            lastMouse.y = mouse.y;
-            mouse.x = t.clientX;
-            mouse.y = t.clientY;
+        this.homeX = width / 2 + (Math.cos(angle) * radius);
+        this.homeY = height / 2 + (Math.sin(angle) * radius * 1.5);
 
-            const dx = mouse.x - lastMouse.x;
-            const dy = mouse.y - lastMouse.y;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-            velocity += dist * 1.5;
-        });
+        this.x = this.homeX;
+        this.y = this.homeY;
 
-        class Particle {
-            constructor() {
-                this.reset();
-            }
+        this.vx = 0;
+        this.vy = 0;
 
-            reset() {
-                const angle = Math.random() * Math.PI * 2;
-                const radius = Math.pow(Math.random(), 0.5) * (Math.min(width, height) * 0.25);
+        this.size = Math.random() * 2 + 0.5;
+        const colorRoll = Math.random();
+        if (colorRoll > 0.9) this.color = `rgba(255, 50, 100, 0.8)`;
+        else if (colorRoll > 0.7) this.color = `rgba(100, 255, 255, 0.8)`;
+        else this.color = `rgba(220, 220, 230, ${Math.random() * 0.5 + 0.2})`;
 
-                this.homeX = width / 2 + (Math.cos(angle) * radius);
-                this.homeY = height / 2 + (Math.sin(angle) * radius * 1.5);
+        this.baseAlpha = Math.random() * 0.8 + 0.2;
+      }
 
-                this.x = this.homeX;
-                this.y = this.homeY;
+      update(currentEntropy) {
+        const dx = this.homeX - this.x;
+        const dy = this.homeY - this.y;
 
-                this.vx = 0;
-                this.vy = 0;
+        const returnStrength = 0.05 / (1 + currentEntropy * 0.05);
 
-                this.size = Math.random() * 2 + 0.5;
-                const colorRoll = Math.random();
-                if (colorRoll > 0.9) this.color = `rgba(255, 50, 100, 0.8)`;
-                else if (colorRoll > 0.7) this.color = `rgba(100, 255, 255, 0.8)`;
-                else this.color = `rgba(220, 220, 230, ${Math.random() * 0.5 + 0.2})`;
+        this.vx += dx * returnStrength;
+        this.vy += dy * returnStrength;
 
-                this.baseAlpha = Math.random() * 0.8 + 0.2;
-            }
-
-            update(currentEntropy) {
-                const dx = this.homeX - this.x;
-                const dy = this.homeY - this.y;
-
-                const returnStrength = 0.05 / (1 + currentEntropy * 0.05);
-
-                this.vx += dx * returnStrength;
-                this.vy += dy * returnStrength;
-
-                if (currentEntropy > 1) {
-                    const noiseX = (Math.random() - 0.5) * currentEntropy * 2;
-                    const noiseY = (Math.random() - 0.5) * currentEntropy * 2;
-                    this.vx += noiseX;
-                    this.vy += noiseY;
-                }
-
-                this.vx *= 0.90;
-                this.vy *= 0.90;
-
-                this.x += this.vx;
-                this.y += this.vy;
-            }
+        if (currentEntropy > 1) {
+          const noiseX = (Math.random() - 0.5) * currentEntropy * 2;
+          const noiseY = (Math.random() - 0.5) * currentEntropy * 2;
+          this.vx += noiseX;
+          this.vy += noiseY;
         }
 
-        function initParticles() {
-            particles = [];
-            for (let i = 0; i < PARTICLE_COUNT; i++) {
-                particles.push(new Particle());
-            }
+        this.vx *= 0.90;
+        this.vy *= 0.90;
+
+        this.x += this.vx;
+        this.y += this.vy;
+      }
+    }
+
+    function initParticles() {
+      particles = [];
+      for (let i = 0; i < PARTICLE_COUNT; i++) {
+        particles.push(new Particle());
+      }
+    }
+
+    function animate() {
+      velocity *= DAMPING;
+      entropy += (velocity - entropy) * 0.1;
+
+      if (entropy > 10) {
+        statusLight.classList.add('unstable');
+        statusText.innerText = "SIGNAL UNSTABLE - DISINTEGRATING";
+        statusText.style.color = "#ff0055";
+        statusText.style.textShadow = "2px 0px red, -2px 0px cyan";
+      } else {
+        statusLight.classList.remove('unstable');
+        statusText.innerText = "SIGNAL STABLE - COALESCING";
+        statusText.style.color = "#e0e0e0";
+        statusText.style.textShadow = "none";
+      }
+
+      const trailAlpha = Math.max(0.1, 0.4 - (entropy * 0.01));
+      ctx.fillStyle = `rgba(5, 5, 5, ${trailAlpha})`;
+      ctx.fillRect(0, 0, width, height);
+
+      const splitAmount = entropy * 1.5;
+      const rOffset = { x: splitAmount, y: 0 };
+      const gOffset = { x: -splitAmount / 2, y: splitAmount / 2 };
+      const bOffset = { x: -splitAmount, y: -splitAmount };
+
+      ctx.globalCompositeOperation = 'screen';
+
+      particles.forEach(p => {
+        p.update(entropy);
+
+        if (entropy > 5) {
+          ctx.fillStyle = `rgba(255, 0, 0, ${p.baseAlpha})`;
+          ctx.fillRect(p.x + rOffset.x, p.y + rOffset.y, p.size, p.size);
+
+          ctx.fillStyle = `rgba(0, 255, 255, ${p.baseAlpha})`;
+          ctx.fillRect(p.x + bOffset.x, p.y + bOffset.y, p.size, p.size);
+        } else {
+          ctx.fillStyle = p.color;
+          ctx.fillRect(p.x, p.y, p.size, p.size);
         }
+      });
 
-        function animate() {
-            velocity *= DAMPING;
-            entropy += (velocity - entropy) * 0.1;
+      if (entropy > 20 && Math.random() > 0.7) {
+        const sliceHeight = Math.random() * 50 + 10;
+        const sliceY = Math.random() * height;
 
-            if (entropy > 10) {
-                statusLight.classList.add('unstable');
-                statusText.innerText = "SIGNAL UNSTABLE - DISINTEGRATING";
-                statusText.style.color = "#ff0055";
-                statusText.style.textShadow = "2px 0px red, -2px 0px cyan";
-            } else {
-                statusLight.classList.remove('unstable');
-                statusText.innerText = "SIGNAL STABLE - COALESCING";
-                statusText.style.color = "#e0e0e0";
-                statusText.style.textShadow = "none";
-            }
+        ctx.fillStyle = `rgba(255, 255, 255, ${Math.random() * 0.2})`;
+        ctx.fillRect(0, sliceY, width, 2);
 
-            const trailAlpha = Math.max(0.1, 0.4 - (entropy * 0.01));
-            ctx.fillStyle = `rgba(5, 5, 5, ${trailAlpha})`;
-            ctx.fillRect(0, 0, width, height);
+        ctx.fillStyle = `rgba(0, 0, 0, 0.5)`;
+        ctx.fillRect(0, sliceY + 5, width, sliceHeight);
+      }
 
-            const splitAmount = entropy * 1.5;
-            const rOffset = { x: splitAmount, y: 0 };
-            const gOffset = { x: -splitAmount / 2, y: splitAmount / 2 };
-            const bOffset = { x: -splitAmount, y: -splitAmount };
+      ctx.globalCompositeOperation = 'source-over';
+      requestAnimationFrame(animate);
+    }
 
-            ctx.globalCompositeOperation = 'screen';
+    resize();
+    animate();
 
-            particles.forEach(p => {
-                p.update(entropy);
-
-                if (entropy > 5) {
-                    ctx.fillStyle = `rgba(255, 0, 0, ${p.baseAlpha})`;
-                    ctx.fillRect(p.x + rOffset.x, p.y + rOffset.y, p.size, p.size);
-
-                    ctx.fillStyle = `rgba(0, 255, 255, ${p.baseAlpha})`;
-                    ctx.fillRect(p.x + bOffset.x, p.y + bOffset.y, p.size, p.size);
-                } else {
-                    ctx.fillStyle = p.color;
-                    ctx.fillRect(p.x, p.y, p.size, p.size);
-                }
-            });
-
-            if (entropy > 20 && Math.random() > 0.7) {
-                const sliceHeight = Math.random() * 50 + 10;
-                const sliceY = Math.random() * height;
-
-                ctx.fillStyle = `rgba(255, 255, 255, ${Math.random() * 0.2})`;
-                ctx.fillRect(0, sliceY, width, 2);
-
-                ctx.fillStyle = `rgba(0, 0, 0, 0.5)`;
-                ctx.fillRect(0, sliceY + 5, width, sliceHeight);
-            }
-
-            ctx.globalCompositeOperation = 'source-over';
-            requestAnimationFrame(animate);
-        }
-
-        resize();
-        animate();
-
-    </script>
+  </script>
 </body>
 
 </html>
